@@ -299,6 +299,7 @@ html.cursor-on [contenteditable]{ cursor:auto; }
 }
 .mmenu__in > a span{ font:400 .6rem/1 var(--mono); color:var(--yellow); letter-spacing:.12em; }
 .mmenu__cta{ margin-top:1.75rem; border-bottom:0!important; }
+.mmenu__in > .mmenu__cta span{ font:inherit; letter-spacing:inherit; color:#0A0A08; }
 .mmenu__meta{ margin-top:1.5rem; font-size:.66rem; color:var(--ink-3); line-height:2; }
 
 .foot{ background:var(--pitch); border-top:1px solid var(--line); padding:clamp(3rem,7vw,6rem) 0 2.5rem; }
